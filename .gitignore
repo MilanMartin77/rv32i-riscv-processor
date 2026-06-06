@@ -1,0 +1,34 @@
+# Simulation output
+*.vcd
+*.vvp
+*.lxt
+*.fst
+cpu_sim
+
+# Vivado project files
+*.xpr
+*.jou
+*.log
+*.str
+.Xil/
+vivado_*.backup.jou
+vivado_*.backup.log
+
+# Vivado generated sources / runs
+**/runs/
+**/sources_1/ip/
+**/.cache/
+**/.hw/
+**/.ip_user_files/
+**/.gen/
+**/sim_1/
+
+# ModelSim
+work/
+transcript
+vsim.wlf
+*.wlf
+
+# OS
+.DS_Store
+Thumbs.db
